@@ -14,8 +14,8 @@ function abbreviate(commune: string): string {
 
 function titleRaw(commune: string, hub: Hub): string {
   return hub === "gare"
-    ? `Taxi ${commune} Gare de Lyon-Part-Dieu | NKAR`
-    : `Taxi ${commune} Aéroport Lyon-Saint-Exupéry`;
+    ? `Taxi ${commune} vers Gare de Lyon-Part-Dieu`
+    : `Taxi ${commune} vers Aéroport Lyon-Saint-Exupéry`;
 }
 
 /**
