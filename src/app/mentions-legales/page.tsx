@@ -30,7 +30,7 @@ function InfoBlock({ title, items }: { title: string; items: Item[] }) {
 }
 
 export default function MentionsLegalesPage() {
-  const { legal } = SITE;
+  const { legal, address } = SITE;
 
   return (
     <div className="bg-slate-50">
@@ -59,6 +59,11 @@ export default function MentionsLegalesPage() {
           items={[
             { label: "Raison sociale", value: legal.raisonSociale },
             { label: "SIREN", value: legal.siren },
+            {
+              label: "Adresse du siège social",
+              value: `${address.street}, ${address.postalCode} ${address.city}`,
+            },
+            { label: "Directeur de la publication", value: legal.directeurPublication },
             { label: "Téléphone", value: SITE.phoneDisplay },
             { label: "E-mail", value: SITE.email },
           ]}

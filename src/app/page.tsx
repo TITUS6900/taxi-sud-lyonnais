@@ -36,7 +36,7 @@ const AVANTAGES = [
   {
     icon: CreditCard,
     title: "Devis clair, sans surprise",
-    description: "Taximètre ou forfait convenu à l'avance, sans frais cachés.",
+    description: "Tarif au taximètre, selon l'arrêté préfectoral du Rhône.",
   },
 ];
 
@@ -54,7 +54,7 @@ const FAQ = [
   {
     question: "Le tarif est-il fixe ou calculé au taximètre ?",
     answer:
-      "Selon le trajet, la tarification s'effectue au taximètre homologué ou au forfait convenu à l'avance. Le prix vous est communiqué avant le départ, sans frais cachés.",
+      "Le tarif est calculé au taximètre homologué, conformément à l'arrêté préfectoral du département du Rhône. Le prix affiché en fin de course correspond au trajet réellement parcouru, sans frais cachés.",
   },
 ];
 
@@ -296,7 +296,7 @@ export default function HomePage() {
                 <DestLink slug={find("Chaponnay", "gare").slug} label="Chaponnay" />,{" "}
                 <DestLink slug={find("Communay", "gare").slug} label="Communay" /> et{" "}
                 <DestLink slug={find("Ternay", "gare").slug} label="Ternay" />. Le
-                tarif est communiqué avant le départ, taximètre ou forfait.
+                tarif est calculé au taximètre, selon l&apos;arrêté préfectoral du Rhône.
               </p>
             </div>
           </div>
@@ -355,16 +355,16 @@ export default function HomePage() {
           <p className="mt-4 leading-relaxed text-slate-600">
             NKAR PRESTIGE exerce une activité de transport de personnes
             réglementée dans le département du Rhône. Notre tarification
-            s&apos;appuie sur le taximètre homologué pour les trajets de
-            proximité, ou sur un forfait convenu à l&apos;avance et
-            communiqué avant le départ pour un trajet vers la gare ou
+            s&apos;appuie exclusivement sur le taximètre homologué,
+            conformément à l&apos;arrêté préfectoral fixé annuellement par le
+            département du Rhône, pour tout trajet vers la gare ou
             l&apos;aéroport. Cette transparence tarifaire signifie
-            l&apos;absence de frais cachés : le prix annoncé au moment de la
-            réservation est le prix final, bagages inclus, quel que soit le
-            véhicule choisi. Nos chauffeurs connaissent parfaitement les
-            communes du Sud Lyonnais et les meilleurs itinéraires vers les
-            deux hubs de transport, pour un trajet ponctuel même aux heures
-            de pointe.
+            l&apos;absence de frais cachés : le tarif affiché en fin de
+            course correspond au trajet réellement parcouru, bagages inclus,
+            quel que soit le véhicule choisi. Nos chauffeurs connaissent
+            parfaitement les communes du Sud Lyonnais et les meilleurs
+            itinéraires vers les deux hubs de transport, pour un trajet
+            ponctuel même aux heures de pointe.
           </p>
         </div>
       </section>
@@ -430,7 +430,7 @@ export default function HomePage() {
             <ol className="mt-6 space-y-5">
               {[
                 ["Contactez-nous", "Téléphone ou WhatsApp, 24h/24."],
-                ["Recevez votre devis", "Taximètre ou forfait convenu à l'avance."],
+                ["Recevez votre devis", "Tarif au taximètre, selon l'arrêté préfectoral du Rhône."],
                 ["Voyagez sereinement", "Chauffeur ponctuel, prise en charge à l'adresse voulue."],
               ].map(([title, desc], i) => (
                 <li key={title} className="flex gap-4">

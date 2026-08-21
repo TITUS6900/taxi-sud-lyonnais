@@ -204,12 +204,13 @@ export default async function DestinationPage({
               Tarifs et réservation
             </h2>
             <p className="mt-4 leading-relaxed text-slate-600">
-              Notre tarification s&apos;appuie sur le taximètre homologué pour
-              les trajets de proximité, ou sur un forfait convenu à
-              l&apos;avance pour un trajet régulier entre {destination.commune}{" "}
-              et {destination.hubNom}. Dans les deux cas, le prix vous est
-              communiqué avant le départ, sans surprise à l&apos;arrivée, que
-              vous réserviez plusieurs jours à l&apos;avance ou le jour même.
+              Notre tarification s&apos;appuie exclusivement sur le taximètre
+              homologué, conformément à l&apos;arrêté préfectoral fixé
+              annuellement par le département du Rhône, pour votre trajet
+              entre {destination.commune} et {destination.hubNom}. Le tarif
+              affiché en fin de course correspond au trajet réellement
+              parcouru, que vous réserviez plusieurs jours à l&apos;avance ou
+              le jour même.
             </p>
             <p className="mt-4 leading-relaxed text-slate-600">
               Aucun supplément n&apos;est appliqué pour les bagages standards,
@@ -267,9 +268,9 @@ export default async function DestinationPage({
                 sans correspondance.
               </li>
               <li>
-                • <strong>Tarif clair</strong> : taximètre ou forfait convenu
-                à l&apos;avance, sans frais cachés ni supplément de dernière
-                minute.
+                • <strong>Tarif clair</strong> : taximètre homologué, selon
+                l&apos;arrêté préfectoral du Rhône, sans frais cachés ni
+                supplément de dernière minute.
               </li>
               <li>
                 • <strong>Flexibilité horaire</strong> : départ à
