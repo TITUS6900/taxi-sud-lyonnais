@@ -33,8 +33,7 @@ export async function generateMetadata({
   const description = buildDestinationDescription(
     destination.hub,
     destination.commune,
-    destination.distanceKm,
-    destination.autoroute
+    destination.distanceKm
   );
 
   return {
