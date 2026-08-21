@@ -164,7 +164,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <h2 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-              Notre flotte
+              Berline et Van 8 places pour vos déplacements dans le Sud Lyonnais
             </h2>
             <p className="mt-3 text-slate-500">
               Deux véhicules pour vos trajets dans le Sud Lyonnais, du
@@ -222,7 +222,7 @@ export default function HomePage() {
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
               <h2 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-                Où souhaitez-vous aller ?
+                Taxis au départ du Sud Lyonnais vers la Gare Part-Dieu et l&apos;Aéroport LYS
               </h2>
               <p className="mt-3 max-w-xl text-slate-500">
                 Nos trajets les plus demandés, vers les deux hubs de transport
